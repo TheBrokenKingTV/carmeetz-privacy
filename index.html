@@ -31,7 +31,7 @@
 <body>
 <main>
 <h1>CarMeetz Privacy Policy</h1>
-<p class="meta">Effective 17 November 2026</p>
+<p class="meta">Effective 29 November 2026</p>
 
 <p>This policy explains what information the CarMeetz mobile app ("CarMeetz", "we", "us") collects, how it is used and shared, and the choices you have. CarMeetz is operated by GoNextApps. If you have questions, contact us at <a href="mailto:appsgonext@gmail.com">appsgonext@gmail.com</a>.</p>
 
@@ -48,14 +48,19 @@
   <li><strong>Your garage:</strong> vehicles (make, model, year, trim, nickname, colour, description), modifications, and photos you choose from your photo library.</li>
   <li><strong>Clubs:</strong> clubs you create or join, including club names, descriptions, logos and your role in them.</li>
   <li><strong>Meets and cruises:</strong> meets you post (title, description, rules, time, and the location you pick), meets you RSVP to, and the vehicle you bring.</li>
+  <li><strong>Meet photos and Instagram posts:</strong> photos you add to a meet or cruise, and links to your Instagram posts or reels that you attach to one. For Instagram links we store only the post's code, not the link as you typed it.</li>
   <li><strong>Routes:</strong> routes you save, including their start point and stops.</li>
+  <li><strong>Reports:</strong> if you report a photo or Instagram post, we store that you reported it so we can review it and take it down.</li>
 </ul>
 
 <h3>Location</h3>
 <p>If you allow it, CarMeetz uses your device's location <em>while the app is in use</em> to show meets near you and to help you place meets and routes on the map. Your current location is used on your device and is <strong>not stored</strong> on our servers. We only store locations you deliberately choose to save, such as the place of a meet you post or the stops on a route. CarMeetz does not track your location in the background. You can turn off location access at any time in your device settings and still use the app.</p>
 
 <h3>Photos</h3>
-<p>CarMeetz asks for access to your photo library only so you can add photos of your vehicles and club logos. We upload only the photos you pick. The app does not use your camera or microphone.</p>
+<p>CarMeetz asks for access to your photo library only so you can add photos of your vehicles, club logos and meet photos. We upload only the photos you pick. The app does not use your camera or microphone.</p>
+
+<h3>Notifications</h3>
+<p>If you allow notifications, CarMeetz stores a push notification token for your device, linked to your account, along with your device's time zone. We use them only to send you notifications about meets and cruises you are going to: a reminder shortly before one starts, and a notice if it is cancelled or its times change. The token is removed when you sign out. You can turn notifications off at any time in your device settings.</p>
 
 <h3>Purchases</h3>
 <p>If you buy an upgrade, the payment is handled by Google Play (or the Apple App Store). We do not receive your card or payment details. We receive and store a record of the purchase (the product, the store, a transaction ID and the date) so we can give you what you bought.</p>
@@ -68,6 +73,7 @@
   <li>To create and run your account and sign you in.</li>
   <li>To show your garage, clubs, meets and routes to you and to other members, as described below.</li>
   <li>To show meets and routes near you and to calculate road routes.</li>
+  <li>To send you notifications about meets and cruises you are going to, if you allow them.</li>
   <li>To process purchases and restore them on your devices.</li>
   <li>To send emails about your account, such as confirming your email address or resetting your password.</li>
   <li>To keep CarMeetz secure, prevent abuse, and fix problems.</li>
@@ -79,6 +85,7 @@
   <li>Your display name and home region.</li>
   <li>Your garage, including your vehicles, photos and modifications.</li>
   <li>Clubs you belong to, meets you post, and meets you have said you are going to.</li>
+  <li>Photos and Instagram posts you add to a meet, which are visible to anyone who can see that meet.</li>
   <li>Meets marked public are visible to all signed-in users, while members-only meets are visible only to members of that club.</li>
 </ul>
 <p>Your email address is never shown to other users. Saved routes are private to you unless you attach them to a meet.</p>
@@ -89,8 +96,11 @@
   <li><strong>Supabase</strong>: hosts our database, file storage and sign-in system, and sends account emails.</li>
   <li><strong>RevenueCat</strong>: manages in-app purchases. It receives your CarMeetz user ID and purchase details.</li>
   <li><strong>Google Play / Apple App Store</strong>: process payments for purchases.</li>
-  <li><strong>Google Maps</strong>: displays maps in the app and opens turn-by-turn directions when you ask for them. Your device's built-in geocoding service may be used to turn a map point into a street address.</li>
+  <li><strong>Expo</strong>: delivers push notifications. It receives your device's push token and the notification text.</li>
+  <li><strong>Apple Maps and Google Maps</strong>: display maps in the app (Apple Maps on iPhone, Google Maps on Android). Turn-by-turn directions open in Google Maps when you ask for them. Your device's built-in geocoding service may be used to turn a map point into a street address.</li>
+  <li><strong>Photon (komoot)</strong>: searches for places when you type an address or place name. Only the search text and the centre of the map are sent, with nothing that identifies you.</li>
   <li><strong>OSRM (Open Source Routing Machine)</strong>: calculates road routes. Only the route's map points are sent, with nothing that identifies you.</li>
+  <li><strong>Instagram</strong>: when you view a meet with Instagram posts attached, the posts are loaded from Instagram as Instagram's own embeds. Instagram receives your request, including your IP address, under Meta's privacy policy.</li>
 </ul>
 <p>Each provider handles data under its own privacy policy. We may also disclose information if required by law, or to protect the safety of our users or the public.</p>
 
@@ -104,7 +114,10 @@
   <li>Your garage: vehicles, photos and modifications.</li>
   <li>Your club memberships and join requests.</li>
   <li>Your RSVPs to meets and cruises.</li>
+  <li>Photos and Instagram posts you added to meets.</li>
   <li>Your saved routes.</li>
+  <li>Your push notification tokens and any notifications waiting to be sent to you.</li>
+  <li>Any reports you made.</li>
   <li>Any unused club credits. Purchases are not refunded.</li>
 </ul>
 <p>Clubs you own are handed over to another member so the community is not lost. A club with no other members is deleted along with its meets. Meets you posted in clubs that continue may remain, but they are no longer linked to you.</p>
@@ -114,6 +127,7 @@
 <p>You can delete individual pieces of your CarMeetz data at any time and keep your account:</p>
 <ul>
   <li><strong>Vehicles, photos and modifications:</strong> open <strong>Garage</strong>, choose a vehicle, and delete the vehicle, a photo or a modification.</li>
+  <li><strong>Meet photos and Instagram posts:</strong> open the meet and delete the photo or remove the post.</li>
   <li><strong>Saved routes:</strong> open the route and delete it.</li>
   <li><strong>Meets you posted:</strong> open the meet and cancel or delete it.</li>
   <li><strong>Clubs:</strong> leave a club, or delete a club you own.</li>
